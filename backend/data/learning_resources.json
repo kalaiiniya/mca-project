@@ -1,0 +1,217 @@
+{
+  "Python": [
+    {"title": "Python Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=rfscVS0vtbw", "platform": "YouTube", "duration": "4.5 hrs"},
+    {"title": "Python for Everybody - Coursera (Audit)", "url": "https://www.coursera.org/specializations/python", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "Machine Learning": [
+    {"title": "Machine Learning Course - Andrew Ng", "url": "https://www.coursera.org/learn/machine-learning", "platform": "Coursera", "duration": "Self-paced"},
+    {"title": "ML with Python - freeCodeCamp", "url": "https://www.youtube.com/watch?v=7eh4d6sabA0", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "Deep Learning": [
+    {"title": "Deep Learning Specialization - Coursera", "url": "https://www.coursera.org/specializations/deep-learning", "platform": "Coursera", "duration": "Self-paced"},
+    {"title": "Deep Learning Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=VyWAvY2CF9c", "platform": "YouTube", "duration": "6 hrs"}
+  ],
+  "TensorFlow": [
+    {"title": "TensorFlow 2.0 Full Course", "url": "https://www.youtube.com/watch?v=tpCFfeUEGs8", "platform": "YouTube", "duration": "7 hrs"},
+    {"title": "TensorFlow Developer Certificate - Coursera", "url": "https://www.coursera.org/professional-certificates/tensorflow-in-practice", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "PyTorch": [
+    {"title": "PyTorch for Deep Learning - freeCodeCamp", "url": "https://www.youtube.com/watch?v=V_xro1bcAuA", "platform": "YouTube", "duration": "25 hrs"},
+    {"title": "PyTorch Official Tutorials", "url": "https://pytorch.org/tutorials/", "platform": "Official Docs", "duration": "Self-paced"}
+  ],
+  "Scikit-learn": [
+    {"title": "Scikit-learn Crash Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=0B5eIE_1vpU", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "SQL": [
+    {"title": "SQL Tutorial - freeCodeCamp", "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY", "platform": "YouTube", "duration": "4 hrs"},
+    {"title": "SQL for Data Science - Coursera", "url": "https://www.coursera.org/learn/sql-for-data-science", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "Statistics": [
+    {"title": "Statistics for Data Science - freeCodeCamp", "url": "https://www.youtube.com/watch?v=xxpc-HPKN28", "platform": "YouTube", "duration": "8 hrs"},
+    {"title": "Statistics with Python - Coursera", "url": "https://www.coursera.org/specializations/statistics-with-python", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "Pandas": [
+    {"title": "Pandas Full Course", "url": "https://www.youtube.com/watch?v=vmEHCJofslg", "platform": "YouTube", "duration": "4 hrs"},
+    {"title": "Pandas Documentation", "url": "https://pandas.pydata.org/docs/getting_started/index.html", "platform": "Official Docs", "duration": "Self-paced"}
+  ],
+  "NumPy": [
+    {"title": "NumPy Full Course", "url": "https://www.youtube.com/watch?v=QUT1VHiLmmI", "platform": "YouTube", "duration": "1 hr"}
+  ],
+  "React": [
+    {"title": "React Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=bMknfKXIFA8", "platform": "YouTube", "duration": "12 hrs"},
+    {"title": "React - Official Tutorial", "url": "https://react.dev/learn", "platform": "Official Docs", "duration": "Self-paced"}
+  ],
+  "Node.js": [
+    {"title": "Node.js Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=Oe421EPjeBE", "platform": "YouTube", "duration": "8 hrs"}
+  ],
+  "Docker": [
+    {"title": "Docker Full Course - TechWorld with Nana", "url": "https://www.youtube.com/watch?v=3c-iBn73dDE", "platform": "YouTube", "duration": "3 hrs"},
+    {"title": "Docker for Beginners - freeCodeCamp", "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "Kubernetes": [
+    {"title": "Kubernetes Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=d6WC5n9G_sM", "platform": "YouTube", "duration": "4 hrs"},
+    {"title": "Kubernetes Tutorial - TechWorld with Nana", "url": "https://www.youtube.com/watch?v=X48VuDVv0do", "platform": "YouTube", "duration": "4 hrs"}
+  ],
+  "AWS": [
+    {"title": "AWS Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=ulprqHHWlng", "platform": "YouTube", "duration": "5 hrs"},
+    {"title": "AWS Cloud Practitioner - Coursera", "url": "https://www.coursera.org/learn/aws-cloud-practitioner-essentials", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "Git": [
+    {"title": "Git Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=RGOj5yH7evk", "platform": "YouTube", "duration": "1 hr"}
+  ],
+  "JavaScript": [
+    {"title": "JavaScript Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=jS4aFq5-91M", "platform": "YouTube", "duration": "8 hrs"}
+  ],
+  "TypeScript": [
+    {"title": "TypeScript Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=30LWjhZzg50", "platform": "YouTube", "duration": "7 hrs"}
+  ],
+  "NLP": [
+    {"title": "NLP with Python - freeCodeCamp", "url": "https://www.youtube.com/watch?v=X2vAabgKiuM", "platform": "YouTube", "duration": "4 hrs"},
+    {"title": "NLP Specialization - Coursera", "url": "https://www.coursera.org/specializations/natural-language-processing", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "MLOps": [
+    {"title": "MLOps Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=NgWujOrCZFo", "platform": "YouTube", "duration": "3 hrs"},
+    {"title": "MLOps Specialization - Coursera", "url": "https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops", "platform": "Coursera", "duration": "Self-paced"}
+  ],
+  "Computer Vision": [
+    {"title": "Computer Vision Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=01sAkU_NvOY", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "Feature Engineering": [
+    {"title": "Feature Engineering - Kaggle Learn", "url": "https://www.kaggle.com/learn/feature-engineering", "platform": "Kaggle", "duration": "Self-paced"}
+  ],
+  "Data Visualization": [
+    {"title": "Data Visualization with Python - freeCodeCamp", "url": "https://www.youtube.com/watch?v=GPVsHOlRBBI", "platform": "YouTube", "duration": "4 hrs"}
+  ],
+  "PostgreSQL": [
+    {"title": "PostgreSQL Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=qw--VYLpxG4", "platform": "YouTube", "duration": "4 hrs"}
+  ],
+  "MongoDB": [
+    {"title": "MongoDB Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=c2M-rlkkT5o", "platform": "YouTube", "duration": "4 hrs"}
+  ],
+  "Linux": [
+    {"title": "Linux Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=sWbUDq4S6Y8", "platform": "YouTube", "duration": "6 hrs"}
+  ],
+  "CI/CD": [
+    {"title": "CI/CD Pipeline with GitHub Actions", "url": "https://www.youtube.com/watch?v=R8_veQiYBjI", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "Terraform": [
+    {"title": "Terraform Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo", "platform": "YouTube", "duration": "2.5 hrs"}
+  ],
+  "Network Security": [
+    {"title": "Network Security Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=hXSFdwIOfnE", "platform": "YouTube", "duration": "8 hrs"}
+  ],
+  "Penetration Testing": [
+    {"title": "Ethical Hacking Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=3Kq1MIfTWCE", "platform": "YouTube", "duration": "15 hrs"}
+  ],
+  "Tableau": [
+    {"title": "Tableau Full Course - Simplilearn", "url": "https://www.youtube.com/watch?v=aHaOIvR00So", "platform": "YouTube", "duration": "6 hrs"}
+  ],
+  "Power BI": [
+    {"title": "Power BI Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=NNSHu0rkew8", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "A/B Testing": [
+    {"title": "A/B Testing - Udacity Free Course", "url": "https://www.udacity.com/course/ab-testing--ud257", "platform": "Udacity", "duration": "Self-paced"}
+  ],
+  "Data Preprocessing": [
+    {"title": "Data Preprocessing - Kaggle Learn", "url": "https://www.kaggle.com/learn/data-cleaning", "platform": "Kaggle", "duration": "Self-paced"}
+  ],
+  "REST APIs": [
+    {"title": "REST API with Python & Flask - freeCodeCamp", "url": "https://www.youtube.com/watch?v=GMppyAPbLYk", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "System Design": [
+    {"title": "System Design Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=m8Icp_Cid5o", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "Microservices": [
+    {"title": "Microservices Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=lL_j7ilk7rc", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "Hugging Face": [
+    {"title": "Hugging Face Course - Official", "url": "https://huggingface.co/learn/nlp-course/chapter1/1", "platform": "Official Docs", "duration": "Self-paced"}
+  ],
+  "Transformers": [
+    {"title": "Transformers Explained - Andrej Karpathy", "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "Model Deployment": [
+    {"title": "Deploy ML Models with FastAPI - freeCodeCamp", "url": "https://www.youtube.com/watch?v=h5wLuVDr0oc", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "Redis": [
+    {"title": "Redis Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=XCsS408ls7Q", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "Monitoring": [
+    {"title": "Prometheus & Grafana Full Course", "url": "https://www.youtube.com/watch?v=9TJx7QTrTyo", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "Ansible": [
+    {"title": "Ansible Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=1id6ERvfozo", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "Angular": [
+    {"title": "Angular Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=3qBXWUpoPHo", "platform": "YouTube", "duration": "7 hrs"}
+  ],
+  "Vue.js": [
+    {"title": "Vue.js Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=FXpIoQ_rT_c", "platform": "YouTube", "duration": "11 hrs"}
+  ],
+  "Django": [
+    {"title": "Django Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=F5mRW0jo-U4", "platform": "YouTube", "duration": "3.5 hrs"}
+  ],
+  "Flask": [
+    {"title": "Flask Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=Qr4QMBUPxWo", "platform": "YouTube", "duration": "7 hrs"}
+  ],
+  "GraphQL": [
+    {"title": "GraphQL Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=ed8SzALpx1Q", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "Hadoop": [
+    {"title": "Hadoop Full Course - Simplilearn", "url": "https://www.youtube.com/watch?v=1vbXmCrkT3Y", "platform": "YouTube", "duration": "7 hrs"}
+  ],
+  "Apache Spark": [
+    {"title": "Apache Spark Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=_C8kWso4ne4", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "Ethical Hacking": [
+    {"title": "Ethical Hacking Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=3Kq1MIfTWCE", "platform": "YouTube", "duration": "15 hrs"}
+  ],
+  "OWASP": [
+    {"title": "OWASP Top 10 Explained", "url": "https://www.youtube.com/watch?v=rWHvp7rUka8", "platform": "YouTube", "duration": "1 hr"}
+  ],
+  "Cryptography": [
+    {"title": "Cryptography Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=AQDCe585Lnc", "platform": "YouTube", "duration": "11 hrs"}
+  ],
+  "Excel": [
+    {"title": "Excel Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=Vl0H-qTclOg", "platform": "YouTube", "duration": "6 hrs"}
+  ],
+  "EDA": [
+    {"title": "Exploratory Data Analysis - Kaggle", "url": "https://www.kaggle.com/learn/data-visualization", "platform": "Kaggle", "duration": "Self-paced"}
+  ],
+  "API Design": [
+    {"title": "REST API Design Best Practices", "url": "https://www.youtube.com/watch?v=7nm1pYuKAhY", "platform": "YouTube", "duration": "1 hr"}
+  ],
+  "Jupyter": [
+    {"title": "Jupyter Notebook Tutorial - freeCodeCamp", "url": "https://www.youtube.com/watch?v=2eCHD6f_phE", "platform": "YouTube", "duration": "1 hr"}
+  ],
+  "GCP": [
+    {"title": "Google Cloud Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=jpno8FSqpc8", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "Azure": [
+    {"title": "Azure Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=NKEFWyqJ5XA", "platform": "YouTube", "duration": "11 hrs"}
+  ],
+  "Testing": [
+    {"title": "Software Testing Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=u6QfIXgjwGQ", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "Next.js": [
+    {"title": "Next.js Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=KjY94sAKLlw", "platform": "YouTube", "duration": "6 hrs"}
+  ],
+  "SIEM": [
+    {"title": "SIEM & Security Operations - YouTube", "url": "https://www.youtube.com/watch?v=6_JZkM4aaVE", "platform": "YouTube", "duration": "2 hrs"}
+  ],
+  "Incident Response": [
+    {"title": "Incident Response - freeCodeCamp", "url": "https://www.youtube.com/watch?v=jrjLjKGEa0k", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "Matplotlib": [
+    {"title": "Matplotlib Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=3Xc3CA655Y4", "platform": "YouTube", "duration": "3 hrs"}
+  ],
+  "Data Pipelines": [
+    {"title": "Data Engineering Full Course - freeCodeCamp", "url": "https://www.youtube.com/watch?v=ysz5S6PUM-U", "platform": "YouTube", "duration": "5 hrs"}
+  ],
+  "High Availability": [
+    {"title": "System Design - Availability Patterns", "url": "https://www.youtube.com/watch?v=xpDnVSmNFX0", "platform": "YouTube", "duration": "1 hr"}
+  ],
+  "Cost Optimization": [
+    {"title": "AWS Cost Optimization", "url": "https://www.youtube.com/watch?v=XiDno0vldGA", "platform": "YouTube", "duration": "1.5 hrs"}
+  ]
+}

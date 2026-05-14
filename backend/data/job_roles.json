@@ -1,0 +1,50 @@
+{
+  "Data Scientist": [
+    "Python", "Machine Learning", "Statistics", "SQL", "Pandas", "NumPy",
+    "Data Visualization", "Scikit-learn", "Feature Engineering", "Deep Learning",
+    "TensorFlow", "A/B Testing", "Data Preprocessing", "Matplotlib", "Jupyter"
+  ],
+  "Web Developer": [
+    "HTML", "CSS", "JavaScript", "React", "Node.js", "REST APIs", "Git",
+    "Responsive Design", "TypeScript", "SQL", "Docker", "Testing", "Agile"
+  ],
+  "AI Engineer": [
+    "Python", "Deep Learning", "TensorFlow", "PyTorch", "NLP", "Computer Vision",
+    "MLOps", "Docker", "Kubernetes", "Machine Learning", "Transformers",
+    "BERT", "Hugging Face", "REST APIs", "Git", "Model Deployment"
+  ],
+  "DevOps Engineer": [
+    "Docker", "Kubernetes", "CI/CD", "AWS", "Linux", "Git", "Terraform",
+    "Ansible", "Jenkins", "GitHub Actions", "Bash", "Monitoring", "Python",
+    "Nginx", "Prometheus", "Grafana"
+  ],
+  "Full Stack Developer": [
+    "HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "SQL",
+    "MongoDB", "REST APIs", "Git", "Docker", "TypeScript", "AWS", "Testing", "CI/CD"
+  ],
+  "ML Engineer": [
+    "Python", "Machine Learning", "Deep Learning", "MLOps", "Docker",
+    "Kubernetes", "TensorFlow", "PyTorch", "Feature Engineering", "SQL",
+    "Scikit-learn", "REST APIs", "Git", "AWS", "Data Pipelines"
+  ],
+  "Cloud Architect": [
+    "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform", "Microservices",
+    "CI/CD", "Cybersecurity", "Linux", "Python", "System Design",
+    "Monitoring", "High Availability", "Cost Optimization"
+  ],
+  "Cybersecurity Analyst": [
+    "Network Security", "Penetration Testing", "Ethical Hacking", "OWASP",
+    "Cryptography", "Linux", "Python", "Firewalls", "IDS/IPS", "SIEM",
+    "Incident Response", "Risk Assessment", "Compliance", "Cloud Security"
+  ],
+  "Data Analyst": [
+    "SQL", "Python", "Excel", "Tableau", "Power BI", "Data Visualization",
+    "Statistics", "Pandas", "NumPy", "A/B Testing", "Hypothesis Testing",
+    "Google Analytics", "Matplotlib", "Reporting", "EDA"
+  ],
+  "Backend Developer": [
+    "Python", "Java", "SQL", "REST APIs", "Docker", "Git", "PostgreSQL",
+    "Redis", "Microservices", "Node.js", "System Design", "API Design",
+    "Testing", "AWS", "Monitoring"
+  ]
+}
